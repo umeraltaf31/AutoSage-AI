@@ -1,0 +1,21 @@
+# OS generated files
+__MACOSX/
+._*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / local configs
+.env
+.env.local
+
+# Local SQLite database (auto-created by app)
+site/data/*.sqlite
+site/data/*.sqlite-journal
+site/data/*.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo

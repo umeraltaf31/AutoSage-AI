@@ -1,0 +1,7 @@
+DirectoryIndex index.php
+Options -Indexes
+<FilesMatch "\.(sqlite|json|csv|md|log)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</FilesMatch>
