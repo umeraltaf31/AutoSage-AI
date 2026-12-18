@@ -5,7 +5,7 @@
 AutoSage AI is a website that helps car owners. You type what your car is doing, and it tells you the likely fault, how urgent it is, what the repair may cost and what to try first.
 
 - **Live website:** https://icy-chocolate-antelope-30.hostingersite.com
-- **Supervisor:** Miss Shehla Saeed
+- **Supervisor:** Dr Awais Qureshi
 
 ---
 
